@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <header class="header">
+        <h1 class="header_h1">Bank of Kerala</h1>
+        <nav class="header_nav"> 
+           <ul class="header_ul">
+            <li><a href="">Home</a></li>
+            <li><a href="">About</a></li>
+                    
+           </ul>    
+
+        </nav>
+    </header>
+
+    <hr>
+
+    <h4>hi <span> </span></h4>
+      <section class="hero">
+       
+
+        <div class="hero_div">
+
+            <article class="hero_article" > 
+                <h3 class="hero_h3">add money</h3>
+                <form class="hero_form" action="">
+                    <input class="hero_input" id="i1" type="text" value="dddddd">
+                    <button type="button" id="b1" onclick="add()">ADD</button>
+                </form>
+
+            </article>
+
+             <article class="hero_article"> 
+                <h3 class="hero_h3">widrow money</h3>
+                <form class="hero_form" action="">
+                    <input class="hero_input" type="text" id="i2">
+                    <button type="button" id="b2" onClick="remove()">WIDROW</button>
+                </form>
+
+            </article>
+ <article class="hero_article"> 
+                <h3 class="hero_h3">Balance</h3>
+               
+                   
+                   <ul id="list">
+                    
+                   </ul>
+            </article>
+
+
+        </div>
+           
+           
+
+
+      </section>
+
+    <script src="home.js"></script>
+
+    <style>
+        *{
+            padding: 0;
+            margin: 0;
+            box-sizing: border-box;
+        }
+        body{
+            min-height: 100vh;
+            background-color: black;
+            color:wheat;
+        }
+        .header
+        {
+            padding: 20px;
+        }
+        h1{
+            text-align: center;
+            font-size: 3rem;
+            padding: 10px;
+        }
+        nav{
+            border-top: solid 5px;
+
+        }
+        li{
+            list-style-type: none;
+        }
+        .header_ul
+        {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            font-size: 1.5rem;
+
+        }
+        .hero_div
+        {
+            display: flex;
+         justify-content: space-around;
+
+        }
+        section
+        {
+            padding-top: 30px;
+           min-height: 470px;
+            /* border: solid red; */
+        }
+
+        article{
+            /* border: solid blue; */
+            width: 400px;
+        }
+        article h3{
+            text-align: center;
+            font-size: 1.5rem;
+            margin-top: 10px;
+            background-color:hsla(0, 0%, 0%, 0.305);
+            border-radius: 10px;
+            padding: 10px;
+            border:solid wheat;
+        }
+        article form{
+          display: flex;
+          justify-content: center;
+          gap: 30px;
+          /* background-color: brown; */
+          margin-top: 20px;
+        }
+
+        article ul{
+        
+            margin-top: 20px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+
+
+        }
+        input{
+            border-radius: 10px;
+            height: 40px;
+            width: 60%;
+             border:solid wheat;
+        }
+        button{
+            padding: 10px 8px;
+            border-radius: 10px;
+            background-color:black;
+             border:solid wheat;
+             color:wheat;
+        }
+        hr{
+            margin:auto;
+            width:80%;
+            background-color: wheat;
+            color: wheat;
+        }
+       ul li a{
+            text-decoration: none;
+        }
+        a:any-link
+        {
+            color: wheat;
+        }
+
+        #list li{
+            font-size: 4rem;
+        }
+
+
+
+    </style>
+</body>
+</html>
